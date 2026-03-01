@@ -1,0 +1,36 @@
+SCRATCH-TO-PYTHON BRIDGE: Repeat 4 Times
+
+This diagram should show side-by-side comparison:
+
+LEFT SIDE - SCRATCH BLOCK:
+┌─────────────────────────┐
+│ repeat (4)              │
+│ ┌─────────────────────┐ │
+│ │ move 10 steps       │ │
+│ │ turn ↻ 90 degrees   │ │
+│ └─────────────────────┘ │
+└─────────────────────────┘
+
+RIGHT SIDE - PYTHON CODE:
+for i in range(4):
+    t.forward(100)
+    t.right(90)
+
+VISUAL CONNECTIONS:
+- Arrow from "repeat (4)" to "range(4)"
+- Arrow from "move 10 steps" to "t.forward(100)"
+- Arrow from "turn 90 degrees" to "t.right(90)"
+- Highlight the indentation in Python matching the nested blocks in Scratch
+
+TEXT LABELS:
+- "Repeat 4 times" (pointing to both)
+- "Same idea, different words!"
+
+To create this diagram:
+1. Screenshot Scratch "repeat" block with move and turn inside
+2. Screenshot or type the Python code
+3. Use image editor to place side-by-side
+4. Add arrows showing connections
+5. Add minimal text labels
+6. Save as repeat-4-times-bridge.png
+7. Delete this .txt file
